@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/banner.svg" alt="Verloxs — Linux, Rust, systems and interfaces" width="100%" />
+  <img src="./assets/banner-v2.svg" alt="Verloxs — Linux, Rust, systems and interfaces" width="100%" />
 </div>
 
 <div align="center">
