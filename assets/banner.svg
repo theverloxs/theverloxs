@@ -65,19 +65,19 @@
     <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="14.5">
       <text x="28" y="78" fill="#f4a261">&gt;</text>
       <text x="46" y="78" fill="#63a4ff">systems/</text>
-      <text x="132" y="78" fill="#a9bdd8">Rust · Linux · low-level</text>
+      <text x="152" y="78" fill="#a9bdd8">Rust · Linux · low-level</text>
 
       <text x="28" y="112" fill="#f4a261">&gt;</text>
       <text x="46" y="112" fill="#63a4ff">tooling/</text>
-      <text x="132" y="112" fill="#a9bdd8">diagnostics · automation</text>
+      <text x="152" y="112" fill="#a9bdd8">diagnostics · automation</text>
 
       <text x="28" y="146" fill="#f4a261">&gt;</text>
       <text x="46" y="146" fill="#63a4ff">interface/</text>
-      <text x="142" y="146" fill="#a9bdd8">Svelte 5 · TypeScript</text>
+      <text x="152" y="146" fill="#a9bdd8">Svelte 5 · TypeScript</text>
 
       <text x="28" y="180" fill="#f4a261">&gt;</text>
       <text x="46" y="180" fill="#63a4ff">craft/</text>
-      <text x="116" y="180" fill="#a9bdd8">schema-driven · resilient</text>
+      <text x="152" y="180" fill="#a9bdd8">schema-driven · resilient</text>
 
       <text x="28" y="214" fill="#22d3ee">$</text>
       <text x="44" y="214" fill="#7f95b8">building clean, resilient tools</text>
