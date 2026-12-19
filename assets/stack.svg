@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 44" width="720" height="44" role="img" aria-label="Rust, Linux, Svelte, TypeScript, Git">
+  <defs>
+    <style>
+      .pill { fill: #0b1322; stroke: #ffffff; stroke-opacity: 0.14; }
+      .label { fill: #e8eefc; font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif; font-size: 14px; font-weight: 600; letter-spacing: 0.2px; }
+    </style>
+  </defs>
+
+  <g>
+    <rect class="pill" x="75" y="4" width="104" height="36" rx="18"/>
+    <circle cx="97" cy="22" r="4" fill="#f6a15c"/>
+    <text class="label" x="109" y="27">Rust</text>
+  </g>
+  <g>
+    <rect class="pill" x="189" y="4" width="96" height="36" rx="18"/>
+    <circle cx="211" cy="22" r="4" fill="#f4f7ff"/>
+    <text class="label" x="223" y="27">Linux</text>
+  </g>
+  <g>
+    <rect class="pill" x="295" y="4" width="118" height="36" rx="18"/>
+    <circle cx="317" cy="22" r="4" fill="#ff6b4a"/>
+    <text class="label" x="329" y="27">Svelte 5</text>
+  </g>
+  <g>
+    <rect class="pill" x="423" y="4" width="132" height="36" rx="18"/>
+    <circle cx="445" cy="22" r="4" fill="#4f9cff"/>
+    <text class="label" x="457" y="27">TypeScript</text>
+  </g>
+  <g>
+    <rect class="pill" x="565" y="4" width="80" height="36" rx="18"/>
+    <circle cx="587" cy="22" r="4" fill="#f06245"/>
+    <text class="label" x="599" y="27">Git</text>
+  </g>
+</svg>
