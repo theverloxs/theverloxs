@@ -1,57 +1,28 @@
 <div align="center">
-  <img src="./assets/banner-v2.svg" alt="Verloxs — Linux, Rust, systems and interfaces" width="100%" />
+  <img src="./assets/banner-v2.svg" alt="Verloxs" width="100%" />
 </div>
 
-<div align="center">
-  <img src="./assets/stack.svg" alt="Rust · Linux · Svelte 5 · TypeScript · Git" width="720" />
-</div>
+# Verloxs
 
----
+I work on low-level software, Linux and Windows internals, and the interfaces around it. Most of my projects are written in C++20 or Rust and focus on turning messy runtime data into tools I can actually use.
 
-## About
+## What I work on
 
-I'm **Verloxs** — I build **Linux-first tools, low-level systems, and interfaces that stay out of the way**.
+- **Systems and internals**: Linux `/proc`, ELF and PE parsing, process and memory inspection, syscalls, dynamic linking, manual mapping, hooking, overlays, signature scanning and offset tooling.
+- **C++20 and Rust**: header-heavy C++20 codebases, cross-platform Linux/Windows builds, minimal-dependency release builds, fixed-buffer config handling, and careful lifetime and failure handling.
+- **Reverse engineering**: IDA and Ghidra, reading disassembly, recovering schemas and offsets, comparing binaries across game updates, and writing verification/update scripts around those findings.
+- **Networking**: TCP framing, relay and server components, WebSocket services, JSON and Postcard payloads.
+- **Interfaces**: Svelte 5, TypeScript and Vite for web UIs; native Panorama/JS/HTML/CSS for in-game menus; dense control panels, live 3D previews, tooltips and custom theming.
+- **Tooling and validation**: CMake and Ninja, GoogleTest, ASan/UBSan, clang-tidy, Python tooling, config compatibility fixtures, project audits and CI workflows.
 
-My work sits at the intersection of **Rust**, **Linux internals**, and **clean product design**: systems that observe carefully, tooling that explains itself, and interfaces that make complex state feel simple.
+## Projects
 
-## What I focus on
+- **suka** (private): cross-platform C++20 systems project covering Linux and Windows internals, native Panorama UI, schema-driven configuration, model and skin catalogs, automated tests and build tooling.
+- **fritzware** (private): Linux-only CS2 external overlay, relay server and web radar built around read-only memory access by default.
+- **VerloxsAutoexec**: my CS2 autoexec and configuration setup.
 
-<table>
-<tr>
-<td width="33%" valign="top">
-<h3>Systems &amp; tooling</h3>
-<p>Linux-first utilities, process and memory tooling, ELF/signature scanning, diagnostics, and automation that stays predictable under pressure.</p>
-</td>
-<td width="33%" valign="top">
-<h3>Interfaces &amp; visualization</h3>
-<p>Fast, legible UIs with Svelte 5, TypeScript, and native rendering. Dense information presented with restraint and a clear visual hierarchy.</p>
-</td>
-<td width="34%" valign="top">
-<h3>Built to last</h3>
-<p>Schema-driven design, graceful recovery from change, sensible defaults, and tests for the logic that matters.</p>
-</td>
-</tr>
-</table>
-
-## Toolbox
-
-| Area | Tools & focus |
-| --- | --- |
-| **Systems** | Rust, Linux, `/proc`, ELF parsing, signature scanning |
-| **Networking** | TCP framing, WebSocket services, Postcard, JSON |
-| **Interface** | Svelte 5, TypeScript, Vite, native UI and rendering |
-| **Craft** | Schema-driven design, config migration, diagnostics, tests |
-
-## How I work
-
-- **Read-only by default** — observe systems without mutating them; clear boundaries matter.
-- **Schema over hardcoding** — resolve structure at runtime and make updates recoverable rather than brittle.
-- **Quiet interfaces** — show dense information only when it helps; keep tools fast, legible, and out of the way.
+Most of my repositories are private for now. If you want to ask about a project or a specific area, message me on GitHub.
 
 ## Connect
 
-Find me on **[GitHub](https://github.com/theverloxs)**.
-
-<div align="center">
-  <sub>Linux · Rust · systems &amp; interfaces</sub>
-</div>
+GitHub: [theverloxs](https://github.com/theverloxs)
